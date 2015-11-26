@@ -5,4 +5,4 @@
 
 + 卡牌解释
     + [[卡牌构成|CardStructure]]
-    + [[卡牌分类|CardType]]
+    + [[卡牌分类|CardType]] - [[通常牌|CardTypeSaber]] | [[被动牌|CardTypeRider]] | [[指令牌|CardTypeCaster]] | [[预读牌|CardTypeAssassin]] | [[必杀牌|CardTypeArcher]] 
